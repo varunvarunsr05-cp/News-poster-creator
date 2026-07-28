@@ -1,7 +1,6 @@
 import { GNEWS_API_KEY } from "./config";
 
-const BASE = "https://gnews.io/api/v4";
-
+const BASE = "https://api.allorigins.win/raw?url=" + encodeURIComponent("https://gnews.io/api/v4");
 export class NewsApiError extends Error {
   constructor(message, code) {
     super(message);
